@@ -1,4 +1,4 @@
-# @appneural/plugin-ci
+# @appneural/cli-plugin-ci
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides continuous integration (CI) tools for the Appneural platfor
 ## Installation
 
 ```bash
-npm add @appneural/plugin-ci
+npm add @appneural/cli-plugin-ci
 ```
 
 ## Available Commands (using anx tools)
