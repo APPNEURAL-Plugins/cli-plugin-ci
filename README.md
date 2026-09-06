@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides continuous integration (CI) tools for the Appneural platform. It enables users to automate builds, tests, and deployments using intelligent commands and automation.
+This plugin provides continuous integration (CI) tools for the APPNEURAL platform. It enables users to automate builds, tests, and deployments using intelligent commands and automation.
 
 ## Benefits
 
